@@ -1,0 +1,4 @@
+- [ ] **Task Title** | Priority | Source | Est: **HH**
+    - Category: Category 
+    - Context: Brief Description
+    - Notes: Additional Info
